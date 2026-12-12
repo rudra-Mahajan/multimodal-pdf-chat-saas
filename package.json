@@ -1,0 +1,12 @@
+{
+  "name": "multimodal-pdf-chat-saas",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node tests/run.js"
+  },
+  "dependencies": {
+    "next": "^14.2.0",
+    "mongodb": "^6.8.0",
+    "openai": "^4.52.0"
+  }
+}
